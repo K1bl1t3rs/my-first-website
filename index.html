@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Group 2 Assignment</title>
+</head>
+<style>
+  body { 
+    font-family: Arial, sans-serif;
+    line-height: 1.6; 
+    margin: 0;
+    background: #f5f7fa; 
+    color: #222; 
+}
+
+header, footer { 
+    background: #1f395e;
+     color: #fff; 
+     padding: 20px; 
+     text-align: center; 
+}
+
+nav { background: #2d5286; 
+    padding: 10px; 
+    text-align: center;
+    position: sticky;
+    top: 0; 
+}
+
+nav a {
+    color: #fff; 
+    margin: 0 10px; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+nav a:hover { 
+    text-decoration: underline; 
+}
+
+main { 
+    max-width: 900px;
+     margin: 20px auto; 
+     padding: 0 15px; 
+ }
+
+section { 
+    background: #fff; 
+    padding: 20px; 
+    margin-bottom: 20px; 
+    border-radius: 6px; 
+    box-shadow: 0 1px 4px rgba(0,0,0,.1); 
+}
+
+table { 
+    border-collapse: collapse; 
+    width: 100%; 
+    margin-top: 10px; 
+}
+
+th, td { 
+    border: 1px solid #999; 
+    padding: 8px; 
+    text-align: left; 
+}
+
+th { 
+    background: #1f3a5f; 
+    color: #fff; 
+}
+
+label { 
+    display: block; 
+    margin-top: 10px; 
+    font-weight: bold; 
+}
+
+input[type=text], input[type=email], input[type=password], input[type=number],
+input[type=date], select, textarea { 
+    width: 100%; 
+    max-width: 400px; 
+    padding: 6px;
+ }
+
+fieldset {
+     margin-top: 15px; 
+}
+
+audio, video { 
+    max-width: 100%; 
+    margin-top: 10px; 
+}
+
+code { 
+    background: #eee; 
+    padding: 2px 5px; 
+}
+
+</style>
+<body id="top">
+
+  <header>
+    <h1>Group 2 Assignment</h1>
+    <p>Group 2 &mdash; Introduction to HTML</p>
+    <p><strong>Group Members:</strong></p>
+    <ol style="display:inline-block; text-align:left; margin:0;">
+      <li>Odudu-Essien Oluwadarasimi Precious</li>
+      <li>Odunlami Oluwatimilehin David</li>
+      <li>Oduntan Timileyin James</li>
+      <li>Ogunrole Fredrick Adewole</li>
+      <li>Ogbodo Ebubechuckwu Michael</li>
+      <li>Ogidan Oluwadamilohun Oluwademilade</li>
+      <li>Ogolo Perfect Chidubem</li>
+      <li>Ogoloma Washington</li>
+      <li>Ogundipe Ademola Victor</li>
+      <li>Ogunlade Obaloluwa Oluwadunbarin</li>
+      <li>Oni-Orisan Segun Damilare</li>
+    </ol>
+  </header>
+
+
+  <nav>
+    <a href="#media">Audio &amp; Video</a>
+    <a href="#linking">Internal Linking</a>
+    <a href="#tables">Tables</a>
+    <a href="#forms">Forms</a>
+    <a href="#semantic">Semantic Tags</a>
+    <a href="#entities">HTML Entities</a>
+  </nav>
+
+  <main>
+    <section id="media">
+      <h2>1. Audio &amp; Video Elements</h2>
+      <p>HTML5 provides the <code>&lt;audio&gt;</code> and <code>&lt;video&gt;</code> elements to embed media without plugins. The <code>controls</code> attribute shows play/pause and volume. The <code>&lt;source&gt;</code> tag lets the browser pick a supported format.</p>
+
+      <h3>Audio</h3>
+      <audio controls>
+        <source src="TheoryOfEverything2.mp3" type="audio/mpeg">
+        <source src="TheoryOfEverything2.ogg" type="audio/ogg">
+      </audio>
+
+      <h3>Video</h3>
+    <iframe width="480" height="300" src="https://www.youtube.com/embed/-TkoO8Z07hI" title="C++ Full Course for free ⚡️" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      <p><small>Other useful attributes: <code>autoplay</code>, <code>loop</code>, <code>muted</code>, <code>preload</code>, <code>width</code>, <code>height</code>.</small></p>
+    </section>
+
+    <section id="linking">
+      <h2>2. Internal Linking</h2>
+      <p>Internal links jump to another part of the same page. First give the target element an <code>id</code>, then link to it with <code>href="#id"</code>. The navigation menu above works this way.</p>
+      <ul>
+        <li><a href="#tables">Jump to the Tables section</a></li>
+        <li><a href="#forms">Jump to the Forms section</a></li>
+        <li><a href="#entities">Jump to the HTML Entities section</a></li>
+        <li><a href="#top">Back to the top of the page</a></li>
+      </ul>
+      <p>Linking to another page in the same site uses a relative path, e.g. <code>&lt;a href="about.html"&gt;About&lt;/a&gt;</code>.</p>
+    </section>
+
+    <section id="tables">
+      <h2>3. Tables</h2>
+      <table>
+        <caption><strong>Group Members</strong></caption>
+        <thead>
+          <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Software Engineering</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Odudu-Essien Oluwadarasimi Precious</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>2</td><td>Odunlami Oluwatimilehin David</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>3</td><td>Oduntan Timileyin James</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>4</td><td>Ogunrole Fredrick Adewole</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>5</td><td>Ogbodo Ebubechuckwu Michael</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>6</td><td>Ogidan Oluwadamilohun Oluwademilade</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>7</td><td>Ogolo Perfect Chidubem</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>8</td><td>Ogoloma Washington</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>9</td><td>Ogundipe Ademola Victor</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>10</td><td>Ogunlade Obaloluwa Oluwadunbarin</td><td>00/0000</td><td>Software Engineering</td></tr>
+          <tr><td>11</td><td>Oni-Orisan Segun Damilare</td><td>00/0000</td><td>Software Engineering</td></tr>
+        </tbody>
+      </table>
+      <p>Key tags: <code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, <code>&lt;td&gt;</code>, <code>&lt;caption&gt;</code>; attributes <code>colspan</code> and <code>rowspan</code> merge cells.</p>
+    </section>
+
+
+    <section id="forms">
+      <h2>4. Forms</h2>
+      <form>
+
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="fullname">Full Name</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" minlength="6" required>
+
+          <label for="age">Age</label>
+          <input type="number" id="age" name="age" min="15" max="60">
+
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob" name="dob">
+
+          <p><strong>Gender:</strong>
+            <input type="radio" id="male" name="gender" value="male"> <label for="male" style="display:inline">Male</label>
+            <input type="radio" id="female" name="gender" value="female"> <label for="female" style="display:inline">Female</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Academic Details</legend>
+
+          <label for="Software Engineering">Select Course</label>
+          <select id="Software Engineering" name="Software Engineering">
+            <option value="" selected disabled>-- Select Course of choice --</option>
+            <optgroup label="Sciences">
+              <option value="cs">Computer Science</option>
+              <option value="math">Mathematics</option>
+              <option value="phy">Physics</option>
+            </optgroup>
+            <optgroup label="Arts">
+              <option value="eng">English</option>
+              <option value="his">History</option>
+            </optgroup>
+          </select>
+
+
+          <p><strong>Interests:</strong><br>
+            <input type="checkbox" id="web" name="interest" value="web"> <label for="web" style="display:inline">Web Development</label><br>
+            <input type="checkbox" id="data" name="interest" value="data"> <label for="data" style="display:inline">Data Science</label><br>
+            <input type="checkbox" id="net" name="interest" value="net"> <label for="net" style="display:inline">Networking</label>
+          </p>
+        </fieldset>
+
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="4" cols="40" placeholder="Write something..."></textarea>
+        
+        <br>
+          <input type="checkbox" id="agree" name="agree" value="yes" required>
+          <label for="agree" style="display:inline">I agree to the terms</label>
+        <br>
+        
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </section>
+
+
+    <section id="semantic">
+      <h2>5. HTML Semantic Tags</h2>
+      <p>Semantic tags describe the meaning of their content, which helps browsers, search engines and screen readers. This whole page uses them:</p>
+      <table>
+        <thead><tr><th>Tag</th><th>Purpose</th><th>Used in this page</th></tr></thead>
+        <tbody>
+          <tr><td><code>&lt;header&gt;</code></td><td>Introductory content / title area</td><td>Top banner with group members</td></tr>
+          <tr><td><code>&lt;nav&gt;</code></td><td>Navigation links</td><td>Menu bar</td></tr>
+          <tr><td><code>&lt;section&gt;</code></td><td>Thematic grouping of content</td><td>Each topic</td></tr>
+          <tr><td><code>&lt;footer&gt;</code></td><td>Footer information</td><td>Bottom of the page</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+  
+    <section id="entities">
+      <h2>6. HTML Entities</h2>
+      <p>Entities display reserved or special characters. They start with <code>&amp;</code> and end with <code>;</code>.</p>
+      <table>
+        <thead><tr><th>Character</th><th>Entity Name</th><th>Entity Number</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr><td>&lt;</td><td><code>&amp;lt;</code></td><td><code>&amp;#60;</code></td><td>Less than</td></tr>
+          <tr><td>&gt;</td><td><code>&amp;gt;</code></td><td><code>&amp;#62;</code></td><td>Greater than</td></tr>
+          <tr><td>&amp;</td><td><code>&amp;amp;</code></td><td><code>&amp;#38;</code></td><td>Ampersand</td></tr>
+          <tr><td>&copy;</td><td><code>&amp;copy;</code></td><td><code>&amp;#169;</code></td><td>Copyright</td></tr>
+          <tr><td>&nbsp;</td><td><code>&amp;nbsp;</code></td><td><code>&amp;#160;</code></td><td>Non-breaking space</td></tr>
+        </tbody>
+      </table>
+      <p>Example with non-breaking spaces: Hello&nbsp;&nbsp;&nbsp;&nbsp;World</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><a href="#top" style="color:#fff">&uarr; Back to top</a></p>
+  </footer>
+
+</body>
+</html>
